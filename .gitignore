@@ -1,0 +1,73 @@
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ── Secrets & local config (NEVER commit) ─────────────────────────
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# ── Caches & test artifacts ───────────────────────────────────────
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+htmlcov/
+.coverage
+.coverage.*
+
+# ── ML / data artifacts (large binaries) ──────────────────────────
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+checkpoints/
+mlruns/
+data/
+*.csv
+*.parquet
+
+# ── IDE / editor ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Replit-specific (this project's origin) ───────────────────────
+.local/
+.replit
+.upm/
+.breakpoints
+
+# ── Legacy clutter from this project ──────────────────────────────
+# Old development scratch — pasted error logs, AI prompts, mockups
+attached_assets/
+# Accidental nested copy of the project
+Stock-Forecaster-Pro/
