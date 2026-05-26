@@ -5,6 +5,9 @@ A machine-learning dashboard for short-horizon stock price forecasting. Combines
 > Educational project. Forecasts carry significant uncertainty. Not financial advice.
 
 ![Stock Forecaster Pro dashboard](docs/dashboard.png)
+![Stock Forecaster Pro dashboard](docs/aman.png)
+![Stock Forecaster Pro dashboard](docs/aman2.png)
+
 
 ## What it does
 
